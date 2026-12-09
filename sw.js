@@ -3,7 +3,7 @@
  * After first load, repeat opens render immediately from local cache (<50ms)
  * while silently refreshing in the background when network is available.
  */
-const CACHE_NAME = 'aroma-quiz-v2026-9';
+const CACHE_NAME = 'aroma-quiz-v2026-10';
 const CORE_ASSETS = ['./', './index.html', './share-logo.jpg', './manifest.json'];
 
 self.addEventListener('install', (event) => {
