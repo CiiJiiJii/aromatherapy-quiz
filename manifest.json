@@ -1,0 +1,16 @@
+{
+  "name": "科学芳疗师 · 2026知识闯关计划",
+  "short_name": "科学芳疗师",
+  "description": "35种单方精油科属与拉丁文 + 2026考试复习题库，每日3分钟多邻国式闯关",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F6F3EC",
+  "theme_color": "#F6F3EC",
+  "icons": [
+    {
+      "src": "./share-logo.jpg",
+      "sizes": "320x320",
+      "type": "image/jpeg"
+    }
+  ]
+}
